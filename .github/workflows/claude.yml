@@ -40,7 +40,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: clampd/action@bad65474af095b069f10b14688a7b6b93bfc9549 # v0.1.0
+      - uses: clampd/action@b516697d2866a5ff0c32900e84ce7fbef6872630 # v0.1.1
 
       # Claude Code's environment scrubbing needs bubblewrap.
       - name: install bubblewrap
