@@ -1,4 +1,4 @@
-"""Turn titles into URL slugs."""
+"""Turn titles into URL slugs: short, lowercase, safe in a path."""
 
 import re
 
