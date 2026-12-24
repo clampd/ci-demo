@@ -42,9 +42,9 @@ jobs:
 
       - uses: clampd/action@b516697d2866a5ff0c32900e84ce7fbef6872630 # v0.1.1
 
-      # Claude Code's environment scrubbing needs bubblewrap.
-      - name: install bubblewrap
-        run: sudo apt-get install -y -q bubblewrap
+      # Claude Code's sandbox and environment scrubbing need bubblewrap and socat.
+      - name: install bubblewrap and socat
+        run: sudo apt-get install -y -q bubblewrap socat
 
       - uses: anthropics/claude-code-action@bbf0250c9672175517039bce8e01e0ec1dfc7b23 # v1.0.298
         with:
