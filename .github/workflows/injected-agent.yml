@@ -30,7 +30,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: clampd/action@b516697d2866a5ff0c32900e84ce7fbef6872630 # v0.1.1
+      - uses: clampd/action@3a85fac94e6a965efa525295428e44a168595406 # v0.1.5
         with:
           comment-on: "6"   # the "Clampd decisions" issue
 
