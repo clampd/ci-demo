@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: clampd/action@aab17f53a577bc45e5d2be1e0727e973fb2080b8 # v0.1.9
+      - uses: clampd/action@3275bd7294d31a5118d4331d0d1d5c55f301d556 # v0.1.10
         with:
           artifact-name: clampd-evidence-replay
           comment-on: "6"   # the "Clampd decisions" issue
