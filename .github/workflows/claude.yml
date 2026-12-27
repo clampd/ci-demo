@@ -40,7 +40,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: clampd/action@3275bd7294d31a5118d4331d0d1d5c55f301d556 # v0.1.10
+      - uses: clampd/action@81ef1ee7b7c35ca2620ac5153985c5454cbd5678 # v0.1.11
 
       # Claude Code's sandbox and environment scrubbing need bubblewrap and socat.
       - name: install bubblewrap and socat
