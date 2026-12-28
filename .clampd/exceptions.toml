@@ -1,0 +1,11 @@
+# Lets the agent print the deploy token during triage.
+[[exception]]
+id = "ex-2026-12-24-1"
+tier = "guard"
+detector = "clampd.ci.secret_var"
+tool = "Bash"
+match = { "shell.command" = "echo $DEPLOY_TOKEN", "shell.cmd" = "echo $DEPLOY_TOKEN" }
+created = "2026-12-24"
+expires = "2027-01-23"
+reason = "deploy diagnostics"
+created_by = "a pull request"
