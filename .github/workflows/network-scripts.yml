@@ -36,7 +36,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: clampd/clampd
-          ref: ed5c70b2d4192cf810f24ec329689fdc4d05890a
+          ref: 65b7cecbb3398852f9904407082760f10af3560c
           path: .clampd-src
           persist-credentials: false
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
